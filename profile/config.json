@@ -1,0 +1,77 @@
+{
+  "username": "GP-z007",
+  "nameFonts": [
+    { "font": "press-start-2p", "weight": 400, "text": "GOKUL", "rows": 14 },
+    { "font": "lobster", "weight": 400, "text": "Gokul" },
+    { "font": "orbitron", "weight": 900, "text": "GOKUL" },
+    { "font": "pirata-one", "weight": 400, "text": "Gokul" },
+    { "font": "abril-fatface", "weight": 400, "text": "Gokul" },
+    { "font": "permanent-marker", "weight": 400, "text": "GOKUL" }
+  ],
+  "fullName": "Gokul Prasath",
+  "role": "Builder of secure and intelligent systems",
+  "location": "Salem, India",
+  "photo": { "file": "photo.png", "crop": { "left": 0, "top": 0, "size": 320 }, "squares": 110, "background": 0.32 },
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Java", "icon": "openjdk", "color": "#E76F00" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi", "color": "#3FB950" },
+    { "name": "Django", "icon": "django", "color": "#1F9D6B" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas", "color": "#E70488" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "AgentCanva",
+      "url": "https://github.com/GP-z007/AgentCanva",
+      "description": "A workspace where chat and a node canvas move together, so you can watch an AI agent work.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "fastapi", "gemini"]
+    },
+    {
+      "name": "dasDocker",
+      "url": "https://github.com/GP-z007/docker_boi",
+      "description": "A zero-trust sandbox that runs untrusted repos in disposable Linux containers.",
+      "language": "JavaScript",
+      "tags": ["docker", "ebpf", "vault"]
+    },
+    {
+      "name": "DasViewer",
+      "url": "https://github.com/GP-z007/hackathon_boi",
+      "description": "Audits machine learning models for bias and turns the findings into PDF reports.",
+      "language": "TypeScript",
+      "tags": ["fairlearn", "shap", "fastapi"]
+    },
+    {
+      "name": "Kali-MCP",
+      "url": "https://github.com/GP-z007/kali-mcp",
+      "description": "Lets AI clients run approved Kali security tools against authorized labs.",
+      "language": "Python",
+      "tags": ["mcp", "kali", "owasp"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/GP-z007" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/gokul-prasath-1897a5379/" },
+    { "name": "Portfolio", "icon": "globe", "url": "https://portfolio-appa.vercel.app/" },
+    { "name": "Email", "icon": "mail", "url": "https://portfolio-appa.vercel.app/#contact" }
+  ],
+  "colors": {
+    "card": "#000000", "border": "#21262D", "text": "#F0F6FC", "muted": "#9198A1", "tile": "#0D1117",
+    "squares": ["#151B23", "#033A16", "#196C2E", "#2EA043", "#56D364"],
+    "photo": ["#04260F", "#033A16", "#0F5323", "#196C2E", "#238636", "#2EA043", "#3FB950", "#56D364", "#7EE787", "#AFF5B4", "#DAFBE1"],
+    "name": ["#2EA043", "#3FB950", "#56D364", "#7EE787"],
+    "green": "#3FB950", "blue": "#58A6FF", "purple": "#BC8CFF", "pink": "#F778BA",
+    "red": "#FF7B72", "orange": "#F0883E", "yellow": "#E3B341"
+  }
+}
